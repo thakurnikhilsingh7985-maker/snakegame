@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Neon Snake</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+        <div class="header">
+            <div class="title">
+                <h1>NEON <span>SNAKE</span></h1>
+            </div>
+            <div class="scores">
+                <div class="score-box">
+                    <span>SCORE</span>
+                    <div id="score">0</div>
+                </div>
+                <div class="score-box">
+                    <span>BEST</span>
+                    <div id="highScore">0</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+            <div id="gameOverlay" class="overlay">
+                <h2 id="overlayTitle">GAME OVER</h2>
+                <p>Score: <span id="finalScore">0</span></p>
+                <button id="restartBtn">TRY AGAIN</button>
+            </div>
+        </div>
+
+
+    </div>
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
